@@ -1,0 +1,9 @@
+{
+    "workspaceFolder": "/home/jovyan/work",
+    "remoteUser": "jovyan",
+    "extensions": [
+        "ms-toolsai.jupyter",
+        "ms-toolsai.datawrangler",
+        "anthropic.claude-code"
+    ]
+}
